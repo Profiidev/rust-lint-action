@@ -48,7 +48,7 @@ describe('getFileMode', () => {
       isDirectory: () => false,
       isFile: () => false,
       isSymbolicLink: () => false
-    } as fs.Stats);
+    } as unknown as fs.Stats);
     expect(() => getFileMode('/dev/fifo', true)).toThrow(
       'Unknown file mode for /dev/fifo'
     );

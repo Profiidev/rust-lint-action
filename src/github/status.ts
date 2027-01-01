@@ -54,7 +54,9 @@ export class Checks {
   private readonly repo: string;
 
   public constructor(private readonly options: StatusOptions) {
-    [this.owner, this.repo] = options.repoName.split('/');
+    const [owner, repo] = options.repoName.split('/');
+    this.owner = owner;
+    this.repo = repo;
   }
 
   /**
